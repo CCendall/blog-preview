@@ -1,97 +1,79 @@
-*, *::before, *::after {
-    box-sizing: border-box;
-  }
+:root {
+  --yellow: hsl(47, 88%, 63%);
+  --grey: hsl(0, 0%, 50%);
+}
 
-  * {
-    margin: 0;
-  }
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Figtree", sans-serif;
+}
 
-  img {
-    display: block;
-    /* max-width: 279px; */
-  }
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 100vh;
+  background-color: var(--yellow);
+}
 
-  a {
-    text-decoration: none;
-  }
+.blog-card {
+  box-shadow: 10px 10px 0px 0px rgba(0, 0, 0, 0.75);
+  width: 24rem;
+  height: 32.6rem;
+  background-color: white;
+  border: 1px solid black;
+  border-radius: 20px;
+}
 
-  body 
-  { 
-    background-color: #F4D04E;
-    color: #7F7F7F;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    min-height: 100vh;
-    font-family: "Figtree", sans-serif;
-    font-size: .875rem;
-  }
+.content {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 100%;
+  padding: 1.5rem;
+}
 
-  main {
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-    background-color: #FFF;
-    padding: 1.5rem;
-    gap: 1.5rem;
-    border-radius: 20px;
-    border:  1px solid black;
-    filter: drop-shadow( .5rem .5rem #000000);
-    max-width: 327px;
-  }
-  
-  h1 {
-    font-size: 1.25rem;
-    font-weight: 800;
-    color: #000;
-  }
+#html-img {
+  width: 21rem;
+  height: 12.5rem;
+  border-radius: 10px;
+}
 
-  .hero span {
-    color: #000;
-    background-color: #F4D04E;
-    font-weight: 800;
-    border-radius: .25rem;
-    padding: .33em 1em;
-    display: inline-flex;
-    width: fit-content;
-  }
+.learning {
+  width: 5.2rem;
+  height: 1.8rem;
+  background-color: var(--yellow);
+  border: 0;
+  border-radius: 4px;
+  font-weight: 900;
+}
 
-  .publish-date {
-    display: none;
-    color: #000;
-  }
+h2 {
+  font-weight: 900;
+}
 
-  .hero {
-    display: flex;
-    flex-direction: column;
-    gap: .75em;
-  }
+h2:hover {
+  cursor: pointer;
+  color: var(--yellow);
+}
 
-  .author {
-    display: flex;
-    gap: .75rem;
-    align-items: center;
-    font-weight: 800;
-    color: #000000;
-  }
+p {
+  color: var(--grey);
+}
 
-  .author img {
-    max-width: 32px;
-  }
+.info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 8.5rem;
+  height: 2rem;
+  font-weight: 900;
+}
 
-  @media only screen and (min-width: 600px) {
-
-    body {
-      font-size: 1rem;
-    }
-
-    .publish-date {
-        display: block;
-    }
-
-    h1:hover, h1:active {
-        color: #F4D04E;
-        cursor: pointer;
-    }
-
-  }
+#user {
+  width: 40px;
+  height: 40px;
+}
